@@ -1,0 +1,375 @@
+[
+  {
+    "code": "CS101",
+    "title": "Introduction to Computing",
+    "department": "Computer Science",
+    "creditHours": 3,
+    "semester": 1,
+    "instructor": "Dr. Tanveer Ahmad",
+    "overview": "Foundational Virtual University course covering computer architecture, binary systems, operating systems, networking, algorithms, databases, and introductory web technologies.",
+    "syllabusTopics": [
+      "Binary Representation & Data Storage",
+      "CPU Architecture & Machine Cycle",
+      "Operating Systems & Process Scheduling",
+      "Computer Networks & Internet Protocols",
+      "Algorithms, Flowcharts & Complexity",
+      "Databases, Software Engineering & AI"
+    ],
+    "resources": [
+      {
+        "fileId": "cs101-updated-handouts-2026",
+        "title": "CS101 Official Updated Handouts (Modules 1–234)",
+        "category": "Handouts",
+        "description": "Complete modular PDF handouts aligned with the latest VU LMS syllabus and video lectures.",
+        "fileSize": "8.4 MB",
+        "pages": 312,
+        "updatedAt": "2026-01-18",
+        "provider": "Cloudflare R2",
+        "downloadUrl": "https://cdn.vustudyhub.example/handouts/CS101-Updated-Handouts.pdf"
+      },
+      {
+        "fileId": "cs101-midterm-solved-mcqs",
+        "title": "CS101 Midterm Solved Past Papers (Moaaz & Waqar)",
+        "category": "Midterm Past Papers",
+        "description": "Verified collection of high-frequency midterm MCQs and short subjective questions from Modules 1–108.",
+        "fileSize": "2.9 MB",
+        "pages": 64,
+        "updatedAt": "2026-02-04",
+        "provider": "Google Drive",
+        "downloadUrl": "https://drive.google.com/uc?export=download&id=VU_CS101_MIDTERM_SOLVED"
+      },
+      {
+        "fileId": "cs101-final-term-grand-file",
+        "title": "CS101 Final Term Mega Solved File (Objective + Subjective)",
+        "category": "Final Term Past Papers",
+        "description": "Curated final term papers covering Modules 109–234 with verified reference page numbers.",
+        "fileSize": "4.2 MB",
+        "pages": 98,
+        "updatedAt": "2026-02-19",
+        "provider": "Cloudflare R2",
+        "downloadUrl": "https://cdn.vustudyhub.example/past-papers/CS101-Final-Term-Mega.pdf"
+      },
+      {
+        "fileId": "cs101-highlighted-short-notes",
+        "title": "CS101 Highlighted Exam-Ready Short Notes",
+        "category": "Highlighted Notes",
+        "description": "Color-coded revision sheet highlighting key definitions, boolean gates, and protocol layers.",
+        "fileSize": "3.1 MB",
+        "pages": 46,
+        "updatedAt": "2026-01-29",
+        "provider": "Google Drive",
+        "downloadUrl": "https://drive.google.com/uc?export=download&id=VU_CS101_HIGHLIGHTED"
+      }
+    ],
+    "mcqs": [
+      {
+        "id": "cs101-q1",
+        "question": "Which register inside the CPU holds the memory address of the next instruction to be fetched?",
+        "options": [
+          "Instruction Register (IR)",
+          "Program Counter (PC)",
+          "Accumulator Register",
+          "Memory Buffer Register"
+        ],
+        "correctIndex": 1,
+        "explanation": "The Program Counter (PC) tracks the address of the next instruction in main memory and increments automatically during the fetch phase.",
+        "examTerm": "Midterm"
+      },
+      {
+        "id": "cs101-q2",
+        "question": "What is the decimal equivalent of the unsigned 8-bit binary number 00101101?",
+        "options": ["37", "43", "45", "53"],
+        "correctIndex": 2,
+        "explanation": "32 + 8 + 4 + 1 = 45.",
+        "examTerm": "Midterm"
+      },
+      {
+        "id": "cs101-q3",
+        "question": "Which protocol operates at the Transport Layer to guarantee reliable, ordered delivery of packets?",
+        "options": ["IP", "UDP", "TCP", "ARP"],
+        "correctIndex": 2,
+        "explanation": "TCP establishes a connection and uses acknowledgments and retransmissions for reliable delivery.",
+        "examTerm": "Final Term"
+      }
+    ]
+  },
+  {
+    "code": "CS201",
+    "title": "Introduction to Programming",
+    "department": "Computer Science",
+    "creditHours": 3,
+    "semester": 2,
+    "instructor": "Dr. Naveed Malik",
+    "overview": "Hands-on C++ programming course covering control structures, functions, arrays, pointers, file handling, structures, classes, and operator overloading.",
+    "syllabusTopics": [
+      "Variables, Data Types & Control Flow",
+      "Functions, Scope & Recursion",
+      "Arrays, Pointers & Memory Addresses",
+      "File Handling with fstream",
+      "Structures, Classes & Constructors",
+      "Dynamic Memory & Operator Overloading"
+    ],
+    "resources": [
+      {
+        "fileId": "cs201-complete-cpp-handouts",
+        "title": "CS201 Complete C++ Handouts (Lectures 1–45)",
+        "category": "Handouts",
+        "description": "Full Virtual University official handout book with worked C++ program listings and memory diagrams.",
+        "fileSize": "7.6 MB",
+        "pages": 486,
+        "updatedAt": "2026-01-12",
+        "provider": "Cloudflare R2",
+        "downloadUrl": "https://cdn.vustudyhub.example/handouts/CS201-Complete-Handouts.pdf"
+      },
+      {
+        "fileId": "cs201-midterm-code-traps",
+        "title": "CS201 Midterm Solved Papers & Pointer Output Guide",
+        "category": "Midterm Past Papers",
+        "description": "Lectures 1–22 midterm MCQs and C++ output-tracing problems with compiler-verified answers.",
+        "fileSize": "2.4 MB",
+        "pages": 52,
+        "updatedAt": "2026-02-07",
+        "provider": "Google Drive",
+        "downloadUrl": "https://drive.google.com/uc?export=download&id=VU_CS201_MIDTERM"
+      },
+      {
+        "fileId": "cs201-final-term-oop-solved",
+        "title": "CS201 Final Term Solved Subjective & MCQs",
+        "category": "Final Term Past Papers",
+        "description": "Comprehensive coverage of classes, friend functions, operator overloading, and templates.",
+        "fileSize": "3.8 MB",
+        "pages": 84,
+        "updatedAt": "2026-02-22",
+        "provider": "Cloudflare R2",
+        "downloadUrl": "https://cdn.vustudyhub.example/past-papers/CS201-Final-Term-Solved.pdf"
+      }
+    ],
+    "mcqs": [
+      {
+        "id": "cs201-q1",
+        "question": "In C++, which operator is used to obtain the memory address of a variable?",
+        "options": ["*", "&", "->", "::"],
+        "correctIndex": 1,
+        "explanation": "The ampersand (&) is the address-of operator in C++.",
+        "examTerm": "Midterm"
+      },
+      {
+        "id": "cs201-q2",
+        "question": "What is the default access specifier for members of a C++ class if none is explicitly stated?",
+        "options": ["public", "protected", "private", "static"],
+        "correctIndex": 2,
+        "explanation": "Class members in C++ default to private, whereas struct members default to public.",
+        "examTerm": "Final Term"
+      }
+    ]
+  },
+  {
+    "code": "MGT201",
+    "title": "Financial Management",
+    "department": "Management",
+    "creditHours": 3,
+    "semester": 3,
+    "instructor": "Prof. Dr. Safdar Ali Butt",
+    "overview": "Core corporate finance course analyzing time value of money, financial statements, bond and stock valuation, capital budgeting, risk-return models, and cost of capital.",
+    "syllabusTopics": [
+      "Time Value of Money & Discounted Cash Flow",
+      "Financial Ratio Analysis & Cash Flows",
+      "Bond Valuation & Yield to Maturity",
+      "Capital Budgeting: NPV, IRR & Payback",
+      "CAPM, Beta & Portfolio Risk",
+      "Weighted Average Cost of Capital (WACC)"
+    ],
+    "resources": [
+      {
+        "fileId": "mgt201-official-handouts-pdf",
+        "title": "MGT201 Financial Management Official Handouts",
+        "category": "Handouts",
+        "description": "Complete 45-lecture VU handbook with TVM tables, ratio formulas, and valuation examples.",
+        "fileSize": "5.9 MB",
+        "pages": 244,
+        "updatedAt": "2026-01-21",
+        "provider": "Cloudflare R2",
+        "downloadUrl": "https://cdn.vustudyhub.example/handouts/MGT201-Handouts.pdf"
+      },
+      {
+        "fileId": "mgt201-formula-sheet-2026",
+        "title": "MGT201 Complete Formula Sheet & Numerical Bank",
+        "category": "Highlighted Notes",
+        "description": "Every exam formula from NPV and CAPM to Gordon Growth Model compiled into a fast-scan sheet.",
+        "fileSize": "1.6 MB",
+        "pages": 28,
+        "updatedAt": "2026-02-11",
+        "provider": "Google Drive",
+        "downloadUrl": "https://drive.google.com/uc?export=download&id=VU_MGT201_FORMULAS"
+      }
+    ],
+    "mcqs": [
+      {
+        "id": "mgt201-q1",
+        "question": "Under the Net Present Value (NPV) rule, an independent capital project should be accepted when:",
+        "options": [
+          "NPV is less than zero",
+          "NPV is greater than zero",
+          "Payback period exceeds project life",
+          "IRR is lower than WACC"
+        ],
+        "correctIndex": 1,
+        "explanation": "A positive NPV means projected cash inflows exceed the initial investment and required return.",
+        "examTerm": "Midterm"
+      }
+    ]
+  },
+  {
+    "code": "ENG101",
+    "title": "English Comprehension",
+    "department": "English",
+    "creditHours": 3,
+    "semester": 1,
+    "instructor": "Prof. Dr. Surriya Shaffi Mir",
+    "overview": "Essential academic reading and writing course developing skimming, scanning, inference, paragraph cohesion, sentence structure, and critical reading skills.",
+    "syllabusTopics": [
+      "Reading Comprehension & Context Clues",
+      "Skimming, Scanning & Main Idea Identification",
+      "Reference Words & Transitional Devices",
+      "Sentence Fragments, Run-ons & Modifiers",
+      "Fact vs. Opinion & Tone Analysis",
+      "Academic Paragraph & Essay Structure"
+    ],
+    "resources": [
+      {
+        "fileId": "eng101-vu-handouts-complete",
+        "title": "ENG101 English Comprehension Handouts (Lectures 1–45)",
+        "category": "Handouts",
+        "description": "Official Virtual University course handouts with reading passages, grammar drills, and answer keys.",
+        "fileSize": "4.8 MB",
+        "pages": 218,
+        "updatedAt": "2026-01-10",
+        "provider": "Google Drive",
+        "downloadUrl": "https://drive.google.com/uc?export=download&id=VU_ENG101_HANDOUTS"
+      },
+      {
+        "fileId": "eng101-midterm-solved-mcqs",
+        "title": "ENG101 Midterm High-Frequency Solved MCQs",
+        "category": "Midterm Past Papers",
+        "description": "Lectures 1–22 verified objective bank focusing on vocabulary in context, clauses, and modifiers.",
+        "fileSize": "1.9 MB",
+        "pages": 44,
+        "updatedAt": "2026-02-02",
+        "provider": "Cloudflare R2",
+        "downloadUrl": "https://cdn.vustudyhub.example/past-papers/ENG101-Midterm-MCQs.pdf"
+      }
+    ],
+    "mcqs": [
+      {
+        "id": "eng101-q1",
+        "question": "Which reading strategy involves rapidly moving your eyes over text to locate a specific date, name, or figure?",
+        "options": ["Skimming", "Scanning", "Inferring", "Paraphrasing"],
+        "correctIndex": 1,
+        "explanation": "Scanning targets specific details, whereas skimming aims to grasp the general gist.",
+        "examTerm": "Midterm"
+      }
+    ]
+  },
+  {
+    "code": "MTH101",
+    "title": "Calculus and Analytical Geometry",
+    "department": "Mathematics",
+    "creditHours": 3,
+    "semester": 1,
+    "instructor": "Dr. Faisal Shah Khan",
+    "overview": "Rigorous introductory calculus covering functions, limits, continuity, differentiation techniques, applications of derivatives, definite/indefinite integration, and conic sections.",
+    "syllabusTopics": [
+      "Coordinates, Graphs & Functions",
+      "Limits, Continuity & L'Hopital's Rule",
+      "Differentiation & Chain Rule",
+      "Maxima, Minima & Curve Sketching",
+      "Indefinite & Definite Integrals",
+      "Conic Sections & Polar Coordinates"
+    ],
+    "resources": [
+      {
+        "fileId": "mth101-vu-handouts-2026",
+        "title": "MTH101 Calculus Official Handouts (Lectures 1–45)",
+        "category": "Handouts",
+        "description": "Complete Virtual University calculus handouts with theorem proofs, graphs, and practice exercises.",
+        "fileSize": "9.1 MB",
+        "pages": 356,
+        "updatedAt": "2026-01-14",
+        "provider": "Cloudflare R2",
+        "downloadUrl": "https://cdn.vustudyhub.example/handouts/MTH101-Handouts.pdf"
+      },
+      {
+        "fileId": "mth101-derivative-integral-cheat-sheet",
+        "title": "MTH101 Derivatives & Integration Formula Handbook",
+        "category": "Highlighted Notes",
+        "description": "Printable quick-reference sheet covering trigonometric identities, standard derivatives, and integration by parts.",
+        "fileSize": "1.4 MB",
+        "pages": 18,
+        "updatedAt": "2026-02-09",
+        "provider": "Cloudflare R2",
+        "downloadUrl": "https://cdn.vustudyhub.example/notes/MTH101-Formula-Handbook.pdf"
+      }
+    ],
+    "mcqs": [
+      {
+        "id": "mth101-q1",
+        "question": "What is the value of the standard trigonometric limit: lim (x → 0) [sin(x) / x]?",
+        "options": ["0", "1", "Infinity", "Undefined"],
+        "correctIndex": 1,
+        "explanation": "By the Squeeze Theorem, lim (x → 0) sin(x)/x = 1 when x is measured in radians.",
+        "examTerm": "Midterm"
+      }
+    ]
+  },
+  {
+    "code": "ECO401",
+    "title": "Economics",
+    "department": "Economics",
+    "creditHours": 3,
+    "semester": 2,
+    "instructor": "Dr. Salman Ahmad",
+    "overview": "Comprehensive microeconomics and macroeconomics course exploring demand-supply equilibrium, elasticity, market structures, GDP accounting, inflation, and monetary/fiscal policy.",
+    "syllabusTopics": [
+      "Demand, Supply & Market Equilibrium",
+      "Price, Income & Cross Elasticity",
+      "Consumer Utility & Indifference Curves",
+      "Perfect Competition, Monopoly & Oligopoly",
+      "National Income Accounting (GDP & GNP)",
+      "Fiscal Policy, Monetary Policy & IS-LM Model"
+    ],
+    "resources": [
+      {
+        "fileId": "eco401-official-handouts-pdf",
+        "title": "ECO401 Economics Official VU Handouts",
+        "category": "Handouts",
+        "description": "Complete 45-lecture handbook covering both Microeconomics (Midterm) and Macroeconomics (Final Term).",
+        "fileSize": "6.2 MB",
+        "pages": 268,
+        "updatedAt": "2026-01-16",
+        "provider": "Cloudflare R2",
+        "downloadUrl": "https://cdn.vustudyhub.example/handouts/ECO401-Handouts.pdf"
+      },
+      {
+        "fileId": "eco401-final-term-macro-solved",
+        "title": "ECO401 Final Term Macroeconomics Solved Mega File",
+        "category": "Final Term Past Papers",
+        "description": "High-yield final term papers covering Keynesian multipliers, AD-AS graphs, and balance of payments.",
+        "fileSize": "3.6 MB",
+        "pages": 79,
+        "updatedAt": "2026-02-21",
+        "provider": "Cloudflare R2",
+        "downloadUrl": "https://cdn.vustudyhub.example/past-papers/ECO401-Final-Term-Solved.pdf"
+      }
+    ],
+    "mcqs": [
+      {
+        "id": "eco401-q1",
+        "question": "If the price elasticity of demand for a product is greater than 1 (|Ed| > 1), demand is classified as:",
+        "options": ["Inelastic", "Elastic", "Unitary elastic", "Perfectly inelastic"],
+        "correctIndex": 1,
+        "explanation": "When |Ed| > 1, quantity demanded responds proportionally more than price.",
+        "examTerm": "Midterm"
+      }
+    ]
+  }
+]
