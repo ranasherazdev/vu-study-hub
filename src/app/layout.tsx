@@ -47,7 +47,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     >
       <body className="flex min-h-screen flex-col bg-[#FAF9F6] font-sans text-slate-900 antialiased">
         {/* Sticky Navbar */}
-       <Navbar />npm run build
+       <Navbar />
 
         <main className="flex-1">{children}</main>
 
