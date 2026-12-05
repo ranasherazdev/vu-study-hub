@@ -291,7 +291,7 @@ export default function HomePortal({ subjects, departments }: HomePortalProps) {
                     <span>{subject.mcqs.length} MCQs</span>
                   </div>
                   <span className="font-semibold text-blue-700 transition-transform group-hover:translate-x-1">
-                    Open →
+                    Open
                   </span>
                 </div>
               </Link>
