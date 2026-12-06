@@ -3,19 +3,22 @@
 import { useEffect, useRef } from 'react';
 
 export default function CustomCursor() {
+  const wrapperRef = useRef<HTMLDivElement>(null);
   const ringRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     if (window.matchMedia('(pointer: coarse)').matches) return;
 
+    const wrapper = wrapperRef.current;
     const ring = ringRef.current;
-    if (!ring) return;
+    if (!wrapper || !ring) return;
 
     let mouseX = -100;
     let mouseY = -100;
     let ringX = -100;
     let ringY = -100;
     let isVisible = false;
+    let isHovered = false;
     let rafId: number;
 
     const handleMouseMove = (e: MouseEvent) => {
@@ -26,36 +29,37 @@ export default function CustomCursor() {
         isVisible = true;
         ringX = mouseX;
         ringY = mouseY;
-        ring.style.opacity = '1';
+        wrapper.style.opacity = '1';
       }
 
       const target = e.target as HTMLElement | null;
-      const isInteractive = Boolean(
-        target?.closest('a, button, input, select, [role="button"]')
+      const hoveringInteractive = Boolean(
+        target?.closest('a, button, input, select, textarea, [role="button"]')
       );
 
-      if (isInteractive) {
-        ring.style.width = '44px';
-        ring.style.height = '44px';
-        ring.style.borderColor = 'rgba(37, 99, 235, 0.6)';
-        ring.style.backgroundColor = 'rgba(59, 130, 246, 0.1)';
-      } else {
-        ring.style.width = '28px';
-        ring.style.height = '28px';
-        ring.style.borderColor = 'rgba(29, 78, 216, 0.45)';
-        ring.style.backgroundColor = 'rgba(37, 99, 235, 0.05)';
+      if (hoveringInteractive !== isHovered) {
+        isHovered = hoveringInteractive;
+        if (isHovered) {
+          ring.style.transform = 'scale(1.5)';
+          ring.style.borderColor = 'rgba(37, 99, 235, 0.7)';
+          ring.style.backgroundColor = 'rgba(59, 130, 246, 0.12)';
+        } else {
+          ring.style.transform = 'scale(1)';
+          ring.style.borderColor = 'rgba(29, 78, 216, 0.45)';
+          ring.style.backgroundColor = 'rgba(37, 99, 235, 0.05)';
+        }
       }
     };
 
     const handleMouseLeave = () => {
       isVisible = false;
-      ring.style.opacity = '0';
+      wrapper.style.opacity = '0';
     };
 
     const animate = () => {
-      ringX += (mouseX - ringX) * 0.16;
-      ringY += (mouseY - ringY) * 0.16;
-      ring.style.transform = `translate3d(${ringX}px, ${ringY}px, 0) translate(-50%, -50%)`;
+      ringX += (mouseX - ringX) * 0.18;
+      ringY += (mouseY - ringY) * 0.18;
+      wrapper.style.transform = `translate3d(${ringX - 14}px, ${ringY - 14}px, 0)`;
       rafId = requestAnimationFrame(animate);
     };
 
@@ -72,16 +76,34 @@ export default function CustomCursor() {
 
   return (
     <div
-      ref={ringRef}
+      ref={wrapperRef}
       aria-hidden="true"
       style={{
+        position: 'fixed',
+        top: 0,
+        left: 0,
         width: '28px',
         height: '28px',
         opacity: 0,
-        borderColor: 'rgba(29, 78, 216, 0.45)',
-        backgroundColor: 'rgba(37, 99, 235, 0.05)',
+        pointerEvents: 'none',
+        zIndex: 9999,
+        willChange: 'transform',
       }}
-      className="pointer-events-none fixed left-0 top-0 z-[9999] hidden rounded-full border transition-[width,height,background-color,border-color,opacity] duration-150 ease-out md:block"
-    />
+      className="hidden md:block"
+    >
+      <div
+        ref={ringRef}
+        style={{
+          width: '100%',
+          height: '100%',
+          borderRadius: '9999px',
+          border: '1.5px solid rgba(29, 78, 216, 0.45)',
+          backgroundColor: 'rgba(37, 99, 235, 0.05)',
+          pointerEvents: 'none',
+          transition:
+            'transform 150ms ease-out, background-color 150ms ease-out, border-color 150ms ease-out',
+        }}
+      />
+    </div>
   );
 }
