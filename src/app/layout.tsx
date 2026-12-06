@@ -4,6 +4,7 @@ import { DM_Sans, IBM_Plex_Mono, Plus_Jakarta_Sans } from 'next/font/google';
 import { getAllSubjects } from '@/lib/subjects';
 import './globals.css';
 import Navbar from '@/components/Navbar';
+import CustomCursor from '@/components/CustomCursor';
 const plusJakarta = Plus_Jakarta_Sans({
   subsets: ['latin'],
   weight: ['600', '700', '800'],
