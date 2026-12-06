@@ -1,75 +1,87 @@
 'use client';
 
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef } from 'react';
 
 export default function CustomCursor() {
   const ringRef = useRef<HTMLDivElement>(null);
-  const [visible, setVisible] = useState(false);
-  const [hovered, setHovered] = useState(false);
 
   useEffect(() => {
     if (window.matchMedia('(pointer: coarse)').matches) return;
+
+    const ring = ringRef.current;
+    if (!ring) return;
 
     let mouseX = -100;
     let mouseY = -100;
     let ringX = -100;
     let ringY = -100;
+    let isVisible = false;
     let rafId: number;
 
     const handleMouseMove = (e: MouseEvent) => {
       mouseX = e.clientX;
       mouseY = e.clientY;
-      if (!visible) setVisible(true);
-    };
 
-    const handleMouseOver = (e: MouseEvent) => {
+      if (!isVisible) {
+        isVisible = true;
+        ringX = mouseX;
+        ringY = mouseY;
+        ring.style.opacity = '1';
+      }
+
       const target = e.target as HTMLElement | null;
-      if (target?.closest('a, button, input, select, [role="button"]')) {
-        setHovered(true);
+      const isInteractive = Boolean(
+        target?.closest('a, button, input, select, [role="button"]')
+      );
+
+      if (isInteractive) {
+        ring.style.width = '44px';
+        ring.style.height = '44px';
+        ring.style.borderColor = 'rgba(37, 99, 235, 0.6)';
+        ring.style.backgroundColor = 'rgba(59, 130, 246, 0.1)';
       } else {
-        setHovered(false);
+        ring.style.width = '28px';
+        ring.style.height = '28px';
+        ring.style.borderColor = 'rgba(29, 78, 216, 0.45)';
+        ring.style.backgroundColor = 'rgba(37, 99, 235, 0.05)';
       }
     };
 
-    const handleMouseLeave = () => setVisible(false);
-    const handleMouseEnter = () => setVisible(true);
+    const handleMouseLeave = () => {
+      isVisible = false;
+      ring.style.opacity = '0';
+    };
 
     const animate = () => {
-      ringX += (mouseX - ringX) * 0.15;
-      ringY += (mouseY - ringY) * 0.15;
-
-      if (ringRef.current) {
-        ringRef.current.style.transform = `translate3d(${ringX}px, ${ringY}px, 0) translate(-50%, -50%)`;
-      }
+      ringX += (mouseX - ringX) * 0.16;
+      ringY += (mouseY - ringY) * 0.16;
+      ring.style.transform = `translate3d(${ringX}px, ${ringY}px, 0) translate(-50%, -50%)`;
       rafId = requestAnimationFrame(animate);
     };
 
-    window.addEventListener('mousemove', handleMouseMove);
-    window.addEventListener('mouseover', handleMouseOver);
+    window.addEventListener('mousemove', handleMouseMove, { passive: true });
     document.addEventListener('mouseleave', handleMouseLeave);
-    document.addEventListener('mouseenter', handleMouseEnter);
     rafId = requestAnimationFrame(animate);
 
     return () => {
       window.removeEventListener('mousemove', handleMouseMove);
-      window.removeEventListener('mouseover', handleMouseOver);
       document.removeEventListener('mouseleave', handleMouseLeave);
-      document.removeEventListener('mouseenter', handleMouseEnter);
       cancelAnimationFrame(rafId);
     };
-  }, [visible]);
+  }, []);
 
   return (
     <div
       ref={ringRef}
       aria-hidden="true"
-      className={`pointer-events-none fixed left-0 top-0 z-[9999] hidden rounded-full border transition-[width,height,background-color,border-color,opacity] duration-200 ease-out md:block ${
-        visible ? 'opacity-100' : 'opacity-0'
-      } ${
-        hovered
-          ? 'h-11 w-11 border-blue-600/60 bg-blue-500/10'
-          : 'h-7 w-7 border-blue-700/45 bg-blue-600/5'
-      }`}
+      style={{
+        width: '28px',
+        height: '28px',
+        opacity: 0,
+        borderColor: 'rgba(29, 78, 216, 0.45)',
+        backgroundColor: 'rgba(37, 99, 235, 0.05)',
+      }}
+      className="pointer-events-none fixed left-0 top-0 z-[9999] hidden rounded-full border transition-[width,height,background-color,border-color,opacity] duration-150 ease-out md:block"
     />
   );
 }
