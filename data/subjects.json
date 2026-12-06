@@ -21,11 +21,11 @@
         "title": "CS101 Official Updated Handouts (Modules 1–234)",
         "category": "Handouts",
         "description": "Complete modular PDF handouts aligned with the latest VU LMS syllabus and video lectures.",
-        "fileSize": "8.4 MB",
-        "pages": 312,
+        "fileSize": "5.63 MB",
+        "pages": 460,
         "updatedAt": "2026-01-18",
         "provider": "Cloudflare R2",
-        "downloadUrl": "https://cdn.vustudyhub.example/handouts/CS101-Updated-Handouts.pdf"
+        "downloadUrl": "https://drive.google.com/uc?export=download&id=1KEMd_RJMVd_bczLjnGSqm-wYeInzI86_/view?usp=sharing"
       },
       {
         "fileId": "cs101-midterm-solved-mcqs",
